@@ -9,13 +9,11 @@ cask "sentinel-app" do
   homepage "https://github.com/alienator88/Sentinel"
 
   auto_updates true
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Sentinel.app"
 
-  uninstall quit:      "com.alienator88.sentinel"
-  
-  zap trash: [
-    "~/Library/Application Support/com.alienator88.sentinel",
-  ]
+  uninstall quit: "com.alienator88.sentinel"
+
+  zap trash: "~/Library/Application Support/com.alienator88.sentinel"
 end
